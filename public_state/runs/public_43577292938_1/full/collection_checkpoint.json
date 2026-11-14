@@ -1,0 +1,163 @@
+{
+  "as_of": "2026-11-14",
+  "collector_version": "0.6.3-data.2",
+  "completed_sources": {
+    "raw/A_SHARE_510300_eastmoney_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:45:37.641787+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "f014d5d76b2bd0cc37a5ed234b0961e23f57ce005308e14548b62695bc1d5e20",
+      "source_label": "Eastmoney:510300:qfq"
+    },
+    "raw/A_SHARE_510300_eastmoney_unadjusted.csv": {
+      "completed_at_utc": "2026-11-14T08:45:39.300990+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "78b4f4d80a571ccbaf56cf88c13efa64167f845140abd6816065560bc6f80b3a",
+      "source_label": "Eastmoney:510300:unadjusted"
+    },
+    "raw/A_SHARE_510300_tencent_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:45:44.836235+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "8f5f3916529df57c123115552340dde63d79bb57e3bdd05014463f4abde5e5b0",
+      "source_label": "Tencent:510300:qfq"
+    },
+    "raw/CASH_511880_eastmoney_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:46:17.722328+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "a43e8c19b7c9f93ca291fb9f345a15a1f90106971ef2a14511854a1f86b81fbd",
+      "source_label": "Eastmoney:511880:qfq"
+    },
+    "raw/CASH_511880_eastmoney_unadjusted.csv": {
+      "completed_at_utc": "2026-11-14T08:46:19.372485+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "3d1f6eede07f9e55354c481381d709dc9de86bafc027c1e21e67347ab3849dba",
+      "source_label": "Eastmoney:511880:unadjusted"
+    },
+    "raw/CASH_511880_tencent_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:46:24.327877+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "f1af0c26105f043106d00a2d13b03ea8084070667a6d51643d1f2b6440fb27d6",
+      "source_label": "Tencent:511880:qfq"
+    },
+    "raw/GOLD_159937_eastmoney_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:46:06.439681+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "dd7aa8289325a4bd1f9743aa93f2f041a2655940f73568d56cdb4f67021c4d65",
+      "source_label": "Eastmoney:159937:qfq"
+    },
+    "raw/GOLD_159937_eastmoney_unadjusted.csv": {
+      "completed_at_utc": "2026-11-14T08:46:09.031574+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "dd7aa8289325a4bd1f9743aa93f2f041a2655940f73568d56cdb4f67021c4d65",
+      "source_label": "Eastmoney:159937:unadjusted"
+    },
+    "raw/GOLD_159937_tencent_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:46:13.969896+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2416,
+      "sha256": "f6f0356c2f618bff9b354e88d9f9e32d52f737dd60929959df6b3b25fce1b7f8",
+      "source_label": "Tencent:159937:qfq"
+    },
+    "raw/US_NASDAQ100_513100_eastmoney_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:45:57.214159+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2415,
+      "sha256": "5d607d80f6603a482c2b33718d4a9b3f32b0ce372139bc175a9fd71fb1983e3f",
+      "source_label": "Eastmoney:513100:qfq"
+    },
+    "raw/US_NASDAQ100_513100_eastmoney_unadjusted.csv": {
+      "completed_at_utc": "2026-11-14T08:46:00.003519+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2415,
+      "sha256": "b23db2cf2923b2ed34485b65499d448f7d68123fcc92c0d0e5ac45861bca8589",
+      "source_label": "Eastmoney:513100:unadjusted"
+    },
+    "raw/US_NASDAQ100_513100_tencent_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:46:04.930437+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2415,
+      "sha256": "da2579438af26f9807beaf8acfa9102a2773b98a681b7f9a5e36b1b5bcb4650a",
+      "source_label": "Tencent:513100:qfq"
+    },
+    "raw/US_SP500_513500_eastmoney_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:45:47.003000+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2415,
+      "sha256": "b9e6035bc17ca0be2630781cc1ea805285c82360617e59d1547b6c30b857f36b",
+      "source_label": "Eastmoney:513500:qfq"
+    },
+    "raw/US_SP500_513500_eastmoney_unadjusted.csv": {
+      "completed_at_utc": "2026-11-14T08:45:50.290287+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2415,
+      "sha256": "3bee7331f08f6ba071dbd73cb3e7decc67681f78b204cfd33e59df098e5d42e9",
+      "source_label": "Eastmoney:513500:unadjusted"
+    },
+    "raw/US_SP500_513500_tencent_qfq.csv": {
+      "completed_at_utc": "2026-11-14T08:45:55.223236+00:00",
+      "first_date": "2016-12-01",
+      "last_date": "2026-11-13",
+      "rows": 2415,
+      "sha256": "a4c6f42ec3bba45646859b892e010ee881ddcebf541dcb4f7ba75627a7dcfc00",
+      "source_label": "Tencent:513500:qfq"
+    }
+  },
+  "created_at_utc": "2026-11-14T08:45:34.945085+00:00",
+  "requested_start": "2016-12-01",
+  "schema_version": "1.0",
+  "status": "SOURCES_COMPLETE",
+  "universe": [
+    {
+      "asset": "A_SHARE",
+      "market_symbol": "sh510300",
+      "name": "沪深300ETF华泰柏瑞",
+      "security": "510300"
+    },
+    {
+      "asset": "US_SP500",
+      "market_symbol": "sh513500",
+      "name": "标普500ETF博时",
+      "security": "513500"
+    },
+    {
+      "asset": "US_NASDAQ100",
+      "market_symbol": "sh513100",
+      "name": "纳指ETF国泰",
+      "security": "513100"
+    },
+    {
+      "asset": "GOLD",
+      "market_symbol": "sz159937",
+      "name": "黄金ETF博时",
+      "security": "159937"
+    },
+    {
+      "asset": "CASH",
+      "market_symbol": "sh511880",
+      "name": "银华日利ETF",
+      "security": "511880"
+    }
+  ],
+  "updated_at_utc": "2026-11-14T08:46:24.468830+00:00"
+}

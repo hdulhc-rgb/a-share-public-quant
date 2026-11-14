@@ -1,11 +1,11 @@
 {
   "adapter_version": "public-collector-1.1",
-  "as_of": "2026-11-07",
-  "data_cutoff": "2026-11-06",
-  "manifest_sha256": "a4dc01564a49ebff2f1dd85c66cb4cbf90c7793bbdae2fd9d9d7ca1cb98bfa2b",
+  "as_of": "2026-11-14",
+  "data_cutoff": "2026-11-13",
+  "manifest_sha256": "0096071dcb030ba114d7ea9c18dde0b55aec61249462e167cffc4eddbf570fc8",
   "model_commit": "6ad8c97af188604cd83f0c5daada15eeda9e6aa7",
-  "packet": "runs/public_42355826934_1/full",
-  "run_id": "public_42355826934_1",
+  "packet": "runs/public_43577292938_1/full",
+  "run_id": "public_43577292938_1",
   "schema": "PUBLIC_SNAPSHOT_POINTER_V1",
   "status": "SUCCESS"
 }
