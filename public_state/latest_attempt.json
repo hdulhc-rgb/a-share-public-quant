@@ -1,23 +1,23 @@
 {
   "adapter_sha256": "18e2c06941530764b99d83368fc9f457b5dac6b9b02fadd6815a3bfb0a54d1ba",
   "adapter_version": "public-collector-1.1",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-21",
   "broker_connection": false,
   "completed_source_count": 15,
-  "data_cutoff": "2026-11-13",
-  "elapsed_ms": 52783,
+  "data_cutoff": "2026-11-20",
+  "elapsed_ms": 37605,
   "failure": null,
-  "finished_at": "2026-11-14T08:46:24.615365+00:00",
+  "finished_at": "2026-11-21T09:25:39.973049+00:00",
   "full_rebuild_reason": "HISTORICAL_REVISION_REQUIRES_FULL_REBUILD",
-  "manifest_sha256": "0096071dcb030ba114d7ea9c18dde0b55aec61249462e167cffc4eddbf570fc8",
+  "manifest_sha256": "5260f6d3147fcadd377478eb81b451689c8445ef4c4f585daeb11c6589e85f91",
   "model_commit": "6ad8c97af188604cd83f0c5daada15eeda9e6aa7",
   "orders_generated": false,
-  "packet": "runs/public_43577292938_1/full",
+  "packet": "runs/public_44889449328_1/full",
   "recovered_source_count": 0,
   "recovered_sources": [],
-  "required_cutoff": "2026-11-13",
+  "required_cutoff": "2026-11-20",
   "retry_ceiling": 2,
-  "run_id": "public_43577292938_1",
+  "run_id": "public_44889449328_1",
   "run_path": "FULL_REBUILD",
   "schema": "PUBLIC_SNAPSHOT_ATTEMPT_V1",
   "source_failures": [],
@@ -89,12 +89,12 @@
       "client": "urllib",
       "host": "push2his.eastmoney.com",
       "params": {
-        "beg": "20261009",
-        "end": "20261113",
+        "beg": "20261016",
+        "end": "20261120",
         "fqt": "1",
         "secid": "1.510300"
       },
-      "request_id": "bca86e51303c070c",
+      "request_id": "a2a6b0b8529b3948",
       "state": "OK"
     },
     {
@@ -103,11 +103,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "1",
         "secid": "1.510300"
       },
-      "request_id": "16b343369c362a68",
+      "request_id": "d695b8856a44015c",
       "state": "OK"
     },
     {
@@ -116,11 +116,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "0",
         "secid": "1.510300"
       },
-      "request_id": "478f85c43e75b02b",
+      "request_id": "4932d99e73edd557",
       "state": "OK"
     },
     {
@@ -168,9 +168,9 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sh510300,day,2024-12-01,2026-11-13,640,qfq"
+        "param": "sh510300,day,2024-12-01,2026-11-20,640,qfq"
       },
-      "request_id": "82e933cb23345b41",
+      "request_id": "83b754c6a31aeddb",
       "state": "OK"
     },
     {
@@ -179,11 +179,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "1",
         "secid": "1.513500"
       },
-      "request_id": "f48c0c89190ca075",
+      "request_id": "bfde63f24098f872",
       "state": "OK"
     },
     {
@@ -192,11 +192,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "0",
         "secid": "1.513500"
       },
-      "request_id": "0f31288d77ebb012",
+      "request_id": "567545fb815c73d2",
       "state": "OK"
     },
     {
@@ -244,9 +244,9 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sh513500,day,2024-12-01,2026-11-13,640,qfq"
+        "param": "sh513500,day,2024-12-01,2026-11-20,640,qfq"
       },
-      "request_id": "13cf23ba0de15a42",
+      "request_id": "54513224880131f9",
       "state": "OK"
     },
     {
@@ -255,11 +255,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "1",
         "secid": "1.513100"
       },
-      "request_id": "fb7749f00b6b90ff",
+      "request_id": "79e5cca0745be8c5",
       "state": "OK"
     },
     {
@@ -268,11 +268,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "0",
         "secid": "1.513100"
       },
-      "request_id": "819e78f520d0d32d",
+      "request_id": "d1939e0d20e835e2",
       "state": "OK"
     },
     {
@@ -320,9 +320,9 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sh513100,day,2024-12-01,2026-11-13,640,qfq"
+        "param": "sh513100,day,2024-12-01,2026-11-20,640,qfq"
       },
-      "request_id": "e8c26a243e6b6887",
+      "request_id": "cba0c233592e6fdf",
       "state": "OK"
     },
     {
@@ -331,11 +331,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "1",
         "secid": "0.159937"
       },
-      "request_id": "3ae3234a3024c172",
+      "request_id": "fb738f2db02a923f",
       "state": "OK"
     },
     {
@@ -344,11 +344,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "0",
         "secid": "0.159937"
       },
-      "request_id": "a6ae03dc02e6f6f2",
+      "request_id": "a607fbd846439550",
       "state": "OK"
     },
     {
@@ -396,9 +396,9 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sz159937,day,2024-12-01,2026-11-13,640,qfq"
+        "param": "sz159937,day,2024-12-01,2026-11-20,640,qfq"
       },
-      "request_id": "7f8ee6e1be02fbc2",
+      "request_id": "f10922856e7d8218",
       "state": "OK"
     },
     {
@@ -407,11 +407,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "1",
         "secid": "1.511880"
       },
-      "request_id": "3b0de35bf331ebdd",
+      "request_id": "08b78a1c5fd3eea0",
       "state": "OK"
     },
     {
@@ -420,11 +420,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20161201",
-        "end": "20261113",
+        "end": "20261120",
         "fqt": "0",
         "secid": "1.511880"
       },
-      "request_id": "d5eb59209f865be5",
+      "request_id": "6f4437c096e20911",
       "state": "OK"
     },
     {
@@ -472,12 +472,12 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sh511880,day,2024-12-01,2026-11-13,640,qfq"
+        "param": "sh511880,day,2024-12-01,2026-11-20,640,qfq"
       },
-      "request_id": "614f4fa49decae37",
+      "request_id": "8dc679ca45112225",
       "state": "OK"
     }
   ],
-  "started_at": "2026-11-14T08:45:31.832424+00:00",
+  "started_at": "2026-11-21T09:25:02.368336+00:00",
   "status": "SUCCESS"
 }
