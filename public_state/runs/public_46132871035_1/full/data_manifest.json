@@ -1,0 +1,117 @@
+{
+  "as_of": "2026-11-28",
+  "broker_connection": false,
+  "collection_checkpoint": {
+    "path": "collection_checkpoint.json",
+    "sha256": "8fcde17101ac3a2ad0e3332535c7091b022c3c8ac5c8f15131bfc4a3650cdd15",
+    "status": "SOURCES_COMPLETE"
+  },
+  "collector_version": "0.6.3-data.2",
+  "demo": false,
+  "gates": {
+    "asset_integrity_and_freshness_passed": true,
+    "common_return_panel_passed": true,
+    "dual_source_adjusted_return_verification_passed": true,
+    "production_return_panel_passed": true
+  },
+  "generated_at_utc": "2026-11-28T09:58:35.919868+00:00",
+  "orders_generated": false,
+  "quality": {
+    "path": "data_quality.csv",
+    "sha256": "b8153c83f4b709b27e999d199a95e742c223bc0434996f2e3b0d17f6f38a560c"
+  },
+  "raw_file_hashes": {
+    "raw/A_SHARE_510300_eastmoney_qfq.csv": "aa5b4d47cbbd905a46c949e8d2fc118c26e0f437d3b9c2117a785deb58b344a3",
+    "raw/A_SHARE_510300_eastmoney_unadjusted.csv": "626ede597ecf5765310babe4020dad7f77447dbd9e413289c08e28c49a09691f",
+    "raw/A_SHARE_510300_tencent_qfq.csv": "dc046385ab9e415e236130902a5e80d76e08e05fa3edf267f352eea573dafbb1",
+    "raw/CASH_511880_eastmoney_qfq.csv": "ddb26d8d16068b30d20531c3cbbefdeb6eebf93a3bd14fa7d5bf9e948cdd0f72",
+    "raw/CASH_511880_eastmoney_unadjusted.csv": "4019b820dab5a92a23b160b90ffd85ac2f1ab5923cd11d0878c38a9ecea32151",
+    "raw/CASH_511880_tencent_qfq.csv": "4cec35922b79afe9aa07a4f9bc0c1f946278012c54d8abdb10d7a6ac464bca30",
+    "raw/GOLD_159937_eastmoney_qfq.csv": "5edf9fff2f14599ce23b655e2c824c360ded7460aed9c8a6c673f0f5d066e24d",
+    "raw/GOLD_159937_eastmoney_unadjusted.csv": "5edf9fff2f14599ce23b655e2c824c360ded7460aed9c8a6c673f0f5d066e24d",
+    "raw/GOLD_159937_tencent_qfq.csv": "399159c2bf32c75475254423d8d7564e4f246d60c6e5b5e2badb4ad29201f221",
+    "raw/US_NASDAQ100_513100_eastmoney_qfq.csv": "3f528bebe9aa2d3183d84c53c4604712e929d685307620e8846a3a90dd53f639",
+    "raw/US_NASDAQ100_513100_eastmoney_unadjusted.csv": "ca9a93750e5ff8f0011cc74a2d03c133dd4a4206c7727a2ecd946468c25c0ebf",
+    "raw/US_NASDAQ100_513100_tencent_qfq.csv": "3f02f6e9f8bc3dc17afbf5d7bb5bf84992fe46aaa4123deb099bae8417acd529",
+    "raw/US_SP500_513500_eastmoney_qfq.csv": "c4daa8760a193243ff4188fbd0b0569874d8e7c3eac10294a0f7e455a5c272e4",
+    "raw/US_SP500_513500_eastmoney_unadjusted.csv": "e5c4a5d32e323eccf65f647412588b8ff0d008801bdabf54496680a9e81401fb",
+    "raw/US_SP500_513500_tencent_qfq.csv": "429c563236c6e4a3139a0f4020372a5b6a857b91c7815031a2859771c6f3ae80"
+  },
+  "requested_start": "2016-12-01",
+  "research_lock": true,
+  "return_panel": {
+    "adjustment": "qfq",
+    "columns": [
+      "A_SHARE",
+      "US_SP500",
+      "US_NASDAQ100",
+      "GOLD",
+      "CASH"
+    ],
+    "max_date": "2026-11-27",
+    "min_date": "2016-12-02",
+    "path": "returns.csv",
+    "return_kind": "distribution_adjusted_market_return_proxy",
+    "rows": 2423,
+    "sha256": "aabd099c36649fe24e813bd40b39ecac5c355b8ecf9ab1620b62478917b2a307",
+    "source_snapshot_frozen": true,
+    "staleness_calendar_days": 1
+  },
+  "schema_version": "1.0",
+  "sources": {
+    "adjustment_semantics_documentation": "https://akshare.akfamily.xyz/data/fund/fund_public.html",
+    "primary": {
+      "adjustment": "qfq",
+      "endpoint": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
+      "provider": "Eastmoney"
+    },
+    "secondary": {
+      "adjustment": "qfq",
+      "endpoint": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get",
+      "provider": "Tencent"
+    }
+  },
+  "universe": [
+    {
+      "asset": "A_SHARE",
+      "market_symbol": "sh510300",
+      "name": "沪深300ETF华泰柏瑞",
+      "security": "510300"
+    },
+    {
+      "asset": "US_SP500",
+      "market_symbol": "sh513500",
+      "name": "标普500ETF博时",
+      "security": "513500"
+    },
+    {
+      "asset": "US_NASDAQ100",
+      "market_symbol": "sh513100",
+      "name": "纳指ETF国泰",
+      "security": "513100"
+    },
+    {
+      "asset": "GOLD",
+      "market_symbol": "sz159937",
+      "name": "黄金ETF博时",
+      "security": "159937"
+    },
+    {
+      "asset": "CASH",
+      "market_symbol": "sh511880",
+      "name": "银华日利ETF",
+      "security": "511880"
+    }
+  ],
+  "verification_policy": {
+    "cumulative_log_return_gap_max": 0.03,
+    "low_volatility_daily_std_max": 0.00075,
+    "low_volatility_p99_diff_max": 0.0015,
+    "max_abs_return_diff_max": 0.03,
+    "maximum_staleness_calendar_days": 7,
+    "median_abs_return_diff_max": 0.0005,
+    "minimum_secondary_overlap": 252,
+    "p99_abs_return_diff_max": 0.005,
+    "return_correlation_min": 0.98
+  }
+}
