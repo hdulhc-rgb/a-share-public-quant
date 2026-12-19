@@ -1,0 +1,217 @@
+{
+  "adapter_sha256": "18e2c06941530764b99d83368fc9f457b5dac6b9b02fadd6815a3bfb0a54d1ba",
+  "adapter_version": "public-collector-1.1",
+  "as_of": "2026-12-19",
+  "broker_connection": false,
+  "completed_source_count": 5,
+  "elapsed_ms": 16574,
+  "failed_stage": "DATA_COLLECTION",
+  "failure": "DataGateClosed:DATA_MISSING:INCOMPLETE_SOURCE_PACKET:10",
+  "failure_classification": "DATA_MISSING",
+  "finished_at": "2026-12-19T07:36:46.371149+00:00",
+  "model_commit": "6ad8c97af188604cd83f0c5daada15eeda9e6aa7",
+  "orders_generated": false,
+  "packet": "runs/public_50460628103_1/incremental",
+  "required_cutoff": "2026-12-18",
+  "retry_ceiling": 2,
+  "run_id": "public_50460628103_1",
+  "run_path": "WEEKLY_INCREMENTAL",
+  "schema": "PUBLIC_SNAPSHOT_ATTEMPT_V1",
+  "source_failures": [
+    {
+      "error": "DATA_MISSING:push2his.eastmoney.com:RemoteDisconnected",
+      "source": "raw/A_SHARE_510300_eastmoney_qfq.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/A_SHARE_510300_eastmoney_unadjusted.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/US_SP500_513500_eastmoney_qfq.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/US_SP500_513500_eastmoney_unadjusted.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/US_NASDAQ100_513100_eastmoney_qfq.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/US_NASDAQ100_513100_eastmoney_unadjusted.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/GOLD_159937_eastmoney_qfq.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/GOLD_159937_eastmoney_unadjusted.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/CASH_511880_eastmoney_qfq.csv"
+    },
+    {
+      "error": "DATA_MISSING:CIRCUIT_OPEN:push2his.eastmoney.com",
+      "source": "raw/CASH_511880_eastmoney_unadjusted.csv"
+    }
+  ],
+  "source_outcomes": [
+    {
+      "source": "raw/A_SHARE_510300_eastmoney_qfq.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/A_SHARE_510300_eastmoney_unadjusted.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/A_SHARE_510300_tencent_qfq.csv",
+      "status": "FETCHED"
+    },
+    {
+      "source": "raw/US_SP500_513500_eastmoney_qfq.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/US_SP500_513500_eastmoney_unadjusted.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/US_SP500_513500_tencent_qfq.csv",
+      "status": "FETCHED"
+    },
+    {
+      "source": "raw/US_NASDAQ100_513100_eastmoney_qfq.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/US_NASDAQ100_513100_eastmoney_unadjusted.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/US_NASDAQ100_513100_tencent_qfq.csv",
+      "status": "FETCHED"
+    },
+    {
+      "source": "raw/GOLD_159937_eastmoney_qfq.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/GOLD_159937_eastmoney_unadjusted.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/GOLD_159937_tencent_qfq.csv",
+      "status": "FETCHED"
+    },
+    {
+      "source": "raw/CASH_511880_eastmoney_qfq.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/CASH_511880_eastmoney_unadjusted.csv",
+      "status": "MISSING"
+    },
+    {
+      "source": "raw/CASH_511880_tencent_qfq.csv",
+      "status": "FETCHED"
+    }
+  ],
+  "source_requests": [
+    {
+      "attempt": 1,
+      "client": "urllib",
+      "host": "push2his.eastmoney.com",
+      "params": {
+        "beg": "20261106",
+        "end": "20261218",
+        "fqt": "1",
+        "secid": "1.510300"
+      },
+      "request_id": "d791469e5c3d4a32",
+      "state": "RemoteDisconnected"
+    },
+    {
+      "attempt": 2,
+      "client": "curl",
+      "host": "push2his.eastmoney.com",
+      "params": {
+        "beg": "20261106",
+        "end": "20261218",
+        "fqt": "1",
+        "secid": "1.510300"
+      },
+      "request_id": "d791469e5c3d4a32",
+      "state": "URLError"
+    },
+    {
+      "attempt": 3,
+      "client": "urllib",
+      "host": "push2his.eastmoney.com",
+      "params": {
+        "beg": "20261106",
+        "end": "20261218",
+        "fqt": "1",
+        "secid": "1.510300"
+      },
+      "request_id": "d791469e5c3d4a32",
+      "state": "RemoteDisconnected"
+    },
+    {
+      "attempt": 1,
+      "client": "urllib",
+      "host": "proxy.finance.qq.com",
+      "params": {
+        "param": "sh510300,day,2026-11-06,2026-12-18,640,qfq"
+      },
+      "request_id": "d2aa159fbfcdb30f",
+      "state": "OK"
+    },
+    {
+      "attempt": 1,
+      "client": "urllib",
+      "host": "proxy.finance.qq.com",
+      "params": {
+        "param": "sh513500,day,2026-11-06,2026-12-18,640,qfq"
+      },
+      "request_id": "d9f4a05ed358d381",
+      "state": "OK"
+    },
+    {
+      "attempt": 1,
+      "client": "urllib",
+      "host": "proxy.finance.qq.com",
+      "params": {
+        "param": "sh513100,day,2026-11-06,2026-12-18,640,qfq"
+      },
+      "request_id": "d4efa49a14b94b2a",
+      "state": "OK"
+    },
+    {
+      "attempt": 1,
+      "client": "urllib",
+      "host": "proxy.finance.qq.com",
+      "params": {
+        "param": "sz159937,day,2026-11-06,2026-12-18,640,qfq"
+      },
+      "request_id": "b4bda3ae248abdf6",
+      "state": "OK"
+    },
+    {
+      "attempt": 1,
+      "client": "urllib",
+      "host": "proxy.finance.qq.com",
+      "params": {
+        "param": "sh511880,day,2026-11-06,2026-12-18,640,qfq"
+      },
+      "request_id": "fbd5efad3682efbe",
+      "state": "OK"
+    }
+  ],
+  "started_at": "2026-12-19T07:36:29.796836+00:00",
+  "status": "FAILED_CLOSED"
+}

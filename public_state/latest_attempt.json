@@ -1,20 +1,20 @@
 {
   "adapter_sha256": "18e2c06941530764b99d83368fc9f457b5dac6b9b02fadd6815a3bfb0a54d1ba",
   "adapter_version": "public-collector-1.1",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-19",
   "broker_connection": false,
   "completed_source_count": 5,
-  "elapsed_ms": 11611,
+  "elapsed_ms": 16574,
   "failed_stage": "DATA_COLLECTION",
   "failure": "DataGateClosed:DATA_MISSING:INCOMPLETE_SOURCE_PACKET:10",
   "failure_classification": "DATA_MISSING",
-  "finished_at": "2026-12-12T16:41:51.957610+00:00",
+  "finished_at": "2026-12-19T07:36:46.371149+00:00",
   "model_commit": "6ad8c97af188604cd83f0c5daada15eeda9e6aa7",
   "orders_generated": false,
-  "packet": "runs/public_48999066372_1/incremental",
-  "required_cutoff": "2026-12-11",
+  "packet": "runs/public_50460628103_1/incremental",
+  "required_cutoff": "2026-12-18",
   "retry_ceiling": 2,
-  "run_id": "public_48999066372_1",
+  "run_id": "public_50460628103_1",
   "run_path": "WEEKLY_INCREMENTAL",
   "schema": "PUBLIC_SNAPSHOT_ATTEMPT_V1",
   "source_failures": [
@@ -128,11 +128,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20261106",
-        "end": "20261211",
+        "end": "20261218",
         "fqt": "1",
         "secid": "1.510300"
       },
-      "request_id": "a90de3cef7214369",
+      "request_id": "d791469e5c3d4a32",
       "state": "RemoteDisconnected"
     },
     {
@@ -141,11 +141,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20261106",
-        "end": "20261211",
+        "end": "20261218",
         "fqt": "1",
         "secid": "1.510300"
       },
-      "request_id": "a90de3cef7214369",
+      "request_id": "d791469e5c3d4a32",
       "state": "URLError"
     },
     {
@@ -154,11 +154,11 @@
       "host": "push2his.eastmoney.com",
       "params": {
         "beg": "20261106",
-        "end": "20261211",
+        "end": "20261218",
         "fqt": "1",
         "secid": "1.510300"
       },
-      "request_id": "a90de3cef7214369",
+      "request_id": "d791469e5c3d4a32",
       "state": "RemoteDisconnected"
     },
     {
@@ -166,9 +166,9 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sh510300,day,2026-11-06,2026-12-11,640,qfq"
+        "param": "sh510300,day,2026-11-06,2026-12-18,640,qfq"
       },
-      "request_id": "8cf2a5154a8a6f8b",
+      "request_id": "d2aa159fbfcdb30f",
       "state": "OK"
     },
     {
@@ -176,9 +176,9 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sh513500,day,2026-11-06,2026-12-11,640,qfq"
+        "param": "sh513500,day,2026-11-06,2026-12-18,640,qfq"
       },
-      "request_id": "c03f5ff12b179b0d",
+      "request_id": "d9f4a05ed358d381",
       "state": "OK"
     },
     {
@@ -186,9 +186,9 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sh513100,day,2026-11-06,2026-12-11,640,qfq"
+        "param": "sh513100,day,2026-11-06,2026-12-18,640,qfq"
       },
-      "request_id": "e393dba68fad2056",
+      "request_id": "d4efa49a14b94b2a",
       "state": "OK"
     },
     {
@@ -196,9 +196,9 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sz159937,day,2026-11-06,2026-12-11,640,qfq"
+        "param": "sz159937,day,2026-11-06,2026-12-18,640,qfq"
       },
-      "request_id": "5f0f6495808e8fbe",
+      "request_id": "b4bda3ae248abdf6",
       "state": "OK"
     },
     {
@@ -206,12 +206,12 @@
       "client": "urllib",
       "host": "proxy.finance.qq.com",
       "params": {
-        "param": "sh511880,day,2026-11-06,2026-12-11,640,qfq"
+        "param": "sh511880,day,2026-11-06,2026-12-18,640,qfq"
       },
-      "request_id": "69c5f6f120264f66",
+      "request_id": "fbd5efad3682efbe",
       "state": "OK"
     }
   ],
-  "started_at": "2026-12-12T16:41:40.347020+00:00",
+  "started_at": "2026-12-19T07:36:29.796836+00:00",
   "status": "FAILED_CLOSED"
 }
