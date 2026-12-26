@@ -1,0 +1,318 @@
+{
+  "as_of": "2026-12-26",
+  "candidates": [
+    {
+      "aligned_nav": null,
+      "aligned_nav_date": null,
+      "avg_amount_20d": 161890276.03885,
+      "closing_discount_premium": null,
+      "code": "159201",
+      "core_universe_changed": false,
+      "data_cutoff": "2026-12-25",
+      "dual_source_diagnostics": {
+        "cumulative_log_return_gap": 0.0,
+        "low_volatility_exception": false,
+        "max_abs_return_diff": 0.0,
+        "median_abs_return_diff": 0.0,
+        "overlap_rows": 446,
+        "p99_abs_return_diff": 0.0,
+        "primary_daily_std": 0.010799941187304436,
+        "return_correlation": 1.0,
+        "secondary_daily_std": 0.010799941187304436,
+        "secondary_total_return_gate_passed": true
+      },
+      "execution_permission": false,
+      "history_rows": 447,
+      "missing": [
+        "LIVE_EXECUTION_PREMIUM",
+        "CURRENT_FEES_TRACKING_AND_SUBSCRIPTION_REVIEW",
+        "STRATEGIC_LEG_PREREGISTRATION"
+      ],
+      "nav_state": "NOT_EVALUABLE",
+      "premium_semantics": "END_OF_DAY_SAME_DATE_ONLY; NOT_EXECUTABLE_INTRADAY_PREMIUM",
+      "source_requests": [
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "push2his.eastmoney.com",
+          "params": {
+            "beg": "20140101",
+            "end": "20261225",
+            "fqt": "1",
+            "secid": "0.159201"
+          },
+          "request_id": "359f9be5ab2fbe41",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "push2his.eastmoney.com",
+          "params": {
+            "beg": "20140101",
+            "end": "20261225",
+            "fqt": "0",
+            "secid": "0.159201"
+          },
+          "request_id": "b5554f7b1413868f",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sz159201,day,2025-02-27,2026-12-25,640,qfq"
+          },
+          "request_id": "92680770062ee13d",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "api.fund.eastmoney.com",
+          "params": {},
+          "request_id": "ed03ec695207df7a",
+          "state": "OK"
+        }
+      ],
+      "status": "WATCHLIST",
+      "unadjusted_close": 1.132
+    },
+    {
+      "aligned_nav": null,
+      "aligned_nav_date": null,
+      "avg_amount_20d": 137267875.33524996,
+      "closing_discount_premium": null,
+      "code": "159232",
+      "core_universe_changed": false,
+      "data_cutoff": "2026-12-25",
+      "dual_source_diagnostics": {
+        "cumulative_log_return_gap": 0.0,
+        "low_volatility_exception": false,
+        "max_abs_return_diff": 0.0,
+        "median_abs_return_diff": 0.0,
+        "overlap_rows": 403,
+        "p99_abs_return_diff": 0.0,
+        "primary_daily_std": 0.010016231855128725,
+        "return_correlation": 1.0,
+        "secondary_daily_std": 0.010016231855128725,
+        "secondary_total_return_gate_passed": true
+      },
+      "execution_permission": false,
+      "history_rows": 404,
+      "missing": [
+        "LIVE_EXECUTION_PREMIUM",
+        "CURRENT_FEES_TRACKING_AND_SUBSCRIPTION_REVIEW",
+        "STRATEGIC_LEG_PREREGISTRATION"
+      ],
+      "nav_state": "NOT_EVALUABLE",
+      "premium_semantics": "END_OF_DAY_SAME_DATE_ONLY; NOT_EXECUTABLE_INTRADAY_PREMIUM",
+      "source_requests": [
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "push2his.eastmoney.com",
+          "params": {
+            "beg": "20140101",
+            "end": "20261225",
+            "fqt": "1",
+            "secid": "0.159232"
+          },
+          "request_id": "606675ed84811ebc",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "push2his.eastmoney.com",
+          "params": {
+            "beg": "20140101",
+            "end": "20261225",
+            "fqt": "0",
+            "secid": "0.159232"
+          },
+          "request_id": "5d7904bbd0653ef5",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sz159232,day,2025-04-30,2026-12-25,640,qfq"
+          },
+          "request_id": "e0840d70c21f963d",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "api.fund.eastmoney.com",
+          "params": {},
+          "request_id": "66b81ff6634a9459",
+          "state": "OK"
+        }
+      ],
+      "status": "WATCHLIST",
+      "unadjusted_close": 1.086
+    },
+    {
+      "aligned_nav": null,
+      "aligned_nav_date": null,
+      "avg_amount_20d": 69254802.7,
+      "closing_discount_premium": null,
+      "code": "513030",
+      "core_universe_changed": false,
+      "data_cutoff": "2026-12-25",
+      "dual_source_diagnostics": {
+        "cumulative_log_return_gap": 0.0,
+        "low_volatility_exception": false,
+        "max_abs_return_diff": 0.0008992805755394517,
+        "median_abs_return_diff": 0.0,
+        "overlap_rows": 2988,
+        "p99_abs_return_diff": 0.0,
+        "primary_daily_std": 0.012538551402236779,
+        "return_correlation": 0.9999983177319032,
+        "secondary_daily_std": 0.012538440318417787,
+        "secondary_total_return_gate_passed": true
+      },
+      "execution_permission": false,
+      "history_rows": 2989,
+      "missing": [
+        "LIVE_EXECUTION_PREMIUM",
+        "CURRENT_FEES_TRACKING_AND_SUBSCRIPTION_REVIEW",
+        "DAX_ECONOMIC_FX_WRAPPER_DECOMPOSITION"
+      ],
+      "nav_state": "NOT_EVALUABLE",
+      "premium_semantics": "END_OF_DAY_SAME_DATE_ONLY; NOT_EXECUTABLE_INTRADAY_PREMIUM",
+      "source_requests": [
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "push2his.eastmoney.com",
+          "params": {
+            "beg": "20140101",
+            "end": "20261225",
+            "fqt": "1",
+            "secid": "1.513030"
+          },
+          "request_id": "beb7134608cf233b",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "push2his.eastmoney.com",
+          "params": {
+            "beg": "20140101",
+            "end": "20261225",
+            "fqt": "0",
+            "secid": "1.513030"
+          },
+          "request_id": "2e2aa4ee1afb0400",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sh513030,day,2014-09-05,2016-09-04,640,qfq"
+          },
+          "request_id": "0c5a8200441e7ee6",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sh513030,day,2016-09-05,2018-09-04,640,qfq"
+          },
+          "request_id": "3b84ea72495df5f4",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sh513030,day,2018-09-05,2020-09-04,640,qfq"
+          },
+          "request_id": "3e56513c5b24365e",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sh513030,day,2020-09-05,2022-09-04,640,qfq"
+          },
+          "request_id": "68883588fb53450a",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sh513030,day,2022-09-05,2024-09-04,640,qfq"
+          },
+          "request_id": "cf8350648dc865ed",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sh513030,day,2024-09-05,2026-09-04,640,qfq"
+          },
+          "request_id": "1503b78997be104e",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "proxy.finance.qq.com",
+          "params": {
+            "param": "sh513030,day,2026-09-05,2026-12-25,640,qfq"
+          },
+          "request_id": "77ae1fd8b0a83279",
+          "state": "OK"
+        },
+        {
+          "attempt": 1,
+          "client": "urllib",
+          "host": "api.fund.eastmoney.com",
+          "params": {},
+          "request_id": "e0fc9b05c5e3597b",
+          "state": "OK"
+        }
+      ],
+      "status": "WATCHLIST",
+      "unadjusted_close": 1.74
+    }
+  ],
+  "elapsed_ms": 21583,
+  "file_hashes": {
+    "159201_nav.json": "f47eb255b83770bbacbeb87199309aa9921fc7db5865d354b022ee047d8e589e",
+    "159201_qfq.csv": "39ec108ee7e0da2adf03cbcf473c2412f96014e5908eb0f706d62477a53a727c",
+    "159201_secondary.csv": "b4c14114da0690e1f11845e1579d4225bbde3bceadac1dc38b253804e78f359e",
+    "159201_unadjusted.csv": "39ec108ee7e0da2adf03cbcf473c2412f96014e5908eb0f706d62477a53a727c",
+    "159232_nav.json": "f47eb255b83770bbacbeb87199309aa9921fc7db5865d354b022ee047d8e589e",
+    "159232_qfq.csv": "99de6d5bcfad651475212b848d3ebdf1f7b95febbde6d70bb749fb9fa602f75b",
+    "159232_secondary.csv": "6259e39a412dc92c46297dc8bc0096995f823e1a20eafcf4605c7695f4262b46",
+    "159232_unadjusted.csv": "0475dae59cf442199fece1fb6cd2b15fba2dec33e993611fa786b7869a07f91f",
+    "513030_nav.json": "f47eb255b83770bbacbeb87199309aa9921fc7db5865d354b022ee047d8e589e",
+    "513030_qfq.csv": "efefdb2f7377ca325fc1f075a1c69b305a9bd2136f2d87a9b9d9f95b93bb57f9",
+    "513030_secondary.csv": "996b2766899a24fccb247075d0f2a9231913465cc9319bb234591038839042c2",
+    "513030_unadjusted.csv": "81d08f276446a3957bc130a9eeb59fdc268c7511d4583713754e8bbb48b8f1e9"
+  },
+  "generated_at": "2026-12-26T08:23:32.212306+00:00",
+  "layer": "INDEPENDENT_CANDIDATES",
+  "orders_generated": false,
+  "required_cutoff": "2026-12-25"
+}
